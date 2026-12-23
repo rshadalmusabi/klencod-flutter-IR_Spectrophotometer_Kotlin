@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">IR Spectrophotometer</string>
+    <string name="title">المحاكي — IR Simulator — عمل الطالب رشاد المصعبي</string>
+    <string name="note">كل الأطياف بيانات محاكاة تعليمية.</string>
+    <string name="free">تجربة حرة</string>
+    <string name="learn">التعلم</string>
+    <string name="train">التدريب</string>
+    <string name="off">Power OFF</string>
+    <string name="bay_empty">Sample Compartment: فارغ</string>
+    <string name="power">① Power</string>
+    <string name="background">③ Background</string>
+    <string name="insert">⑤ Insert Sample</string>
+    <string name="scan">⑧ Start Scan</string>
+    <string name="sample">④ العينة</string>
+    <string name="method">الطريقة</string>
+    <string name="scans">⑥ Scans</string>
+    <string name="res">⑦ Resolution (cm⁻¹)</string>
+    <string name="noise">الضوضاء</string>
+    <string name="yaxis">محور Y</string>
+    <string name="wmax">من cm⁻¹</string>
+    <string name="wmin">إلى cm⁻¹</string>
+    <string name="compare">مقارنة مع</string>
+    <string name="start">ابدأ بالضغط على Power.</string>
+    <string name="png">حفظ PNG</string>
+    <string name="csv">تصدير CSV</string>
+    <string name="peaks">القمم</string>
+    <string name="report">تقرير PDF</string>
+    <string name="next">القمة التالية ▶</string>
+    <string name="tap">المس أي قمة لعرض تفسيرها.</string>
+</resources>

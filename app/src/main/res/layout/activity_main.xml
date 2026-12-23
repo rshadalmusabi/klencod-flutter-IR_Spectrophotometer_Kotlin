@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true" android:layoutDirection="rtl" android:textDirection="rtl">
+<LinearLayout style="@style/Fill" android:orientation="vertical" android:padding="12dp">
+<TextView android:id="@+id/title" style="@style/Fill" android:padding="8dp" android:textSize="18sp" android:textStyle="bold" android:text="@string/title"/>
+<TextView android:id="@+id/note" style="@style/Fill" android:padding="8dp"  android:text="@string/note"/>
+<LinearLayout style="@style/Fill"><Button android:id="@+id/mFree" style="@style/Half" android:text="@string/free"/><Button android:id="@+id/mLearn" style="@style/Half" android:text="@string/learn"/><Button android:id="@+id/mTrain" style="@style/Half" android:text="@string/train"/></LinearLayout>
+<TextView android:id="@+id/screen" style="@style/Fill" android:padding="8dp" android:background="@color/screenBg" android:textColor="@color/screenText" android:typeface="monospace" android:minLines="3" android:textDirection="ltr" android:text="@string/off"/>
+<TextView android:id="@+id/bay" style="@style/Fill" android:padding="8dp"  android:text="@string/bay_empty"/>
+<LinearLayout style="@style/Fill"><Button android:id="@+id/bPower" style="@style/Half" android:text="@string/power"/><Button android:id="@+id/bBg" style="@style/Half" android:text="@string/background"/></LinearLayout>
+<LinearLayout style="@style/Fill"><Button android:id="@+id/bIns" style="@style/Half" android:text="@string/insert"/><Button android:id="@+id/bScan" style="@style/Half" android:text="@string/scan"/></LinearLayout>
+<GridLayout style="@style/Fill" android:columnCount="2">
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/sample"/><Spinner android:id="@+id/smp" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/method"/><Spinner android:id="@+id/meth" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/scans"/><Spinner android:id="@+id/scans" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/res"/><Spinner android:id="@+id/res" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/noise"/><SeekBar android:id="@+id/noise" style="@style/Fill" android:max="10" android:progress="3" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/yaxis"/><Spinner android:id="@+id/yax" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/wmax"/><EditText android:id="@+id/wmax" style="@style/Fill" android:inputType="number" android:text="4000"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/wmin"/><EditText android:id="@+id/wmin" style="@style/Fill" android:inputType="number" android:text="400"/></LinearLayout>
+<LinearLayout style="@style/Cell"><TextView style="@style/Fill" android:text="@string/compare"/><Spinner android:id="@+id/cmp" style="@style/Fill" android:minHeight="48dp"/></LinearLayout>
+</GridLayout>
+<TextView android:id="@+id/steps" style="@style/Fill" android:padding="8dp" android:textSize="12sp" android:textDirection="ltr"/>
+<TextView android:id="@+id/msg" style="@style/Fill" android:padding="8dp" android:textStyle="bold" android:text="@string/start"/>
+<LinearLayout android:id="@+id/train" style="@style/Fill" android:orientation="vertical" android:visibility="gone"/>
+<com.irlab.simulator.SpectrumView android:id="@+id/spectrum" android:layout_width="match_parent" android:layout_height="280dp"/>
+<LinearLayout style="@style/Fill"><Button android:id="@+id/bPng" style="@style/Half" android:text="@string/png"/><Button android:id="@+id/bCsv" style="@style/Half" android:text="@string/csv"/></LinearLayout>
+<LinearLayout style="@style/Fill"><Button android:id="@+id/bPk" style="@style/Half" android:text="@string/peaks"/><Button android:id="@+id/bRep" style="@style/Half" android:text="@string/report"/></LinearLayout>
+<TextView android:id="@+id/info" style="@style/Fill" android:padding="8dp"  android:text="@string/tap"/>
+<Button android:id="@+id/bNext" style="@style/Fill" android:text="@string/next" android:visibility="gone"/>
+<TableLayout android:id="@+id/ptab" style="@style/Fill" android:stretchColumns="2" android:shrinkColumns="1,2"/>
+</LinearLayout></ScrollView>
